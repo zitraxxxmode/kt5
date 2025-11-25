@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    overflow: hidden;
+}
+.bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: url("maxresdefault.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.car {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-image: url("3c60e8b3-5c51-4a47-9b9d-66dca6526b5d_removalai_preview\ \(1\).png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: transparent;
+
+    animation: moveCar 4s linear forwards;
+    bottom: 40px;
+}
+@keyframes moveCar {
+    from {
+        left: -230px;
+    }
+    to {
+        left: calc(100vw - 250px);
+    }
+}
